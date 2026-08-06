@@ -1,2 +1,10 @@
 [server]
 fileWatcherType = "none"
+
+[theme]
+base = "light"
+primaryColor = "#2E7D4F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF1EA"
+textColor = "#1C2A1E"
+font = "sans serif"
