@@ -5,7 +5,7 @@ fragmented agricultural data, real-time weather information, and a
 retrieval-augmented knowledge base — built for **IT41043: Intelligent
 Systems (Agentic AI)**, Horizon Campus, Faculty of IT.
 
-**Live Demo:** _add your Streamlit Community Cloud URL here after deployment_
+**Live Demo:** [crop-yield-agentic-ai.streamlit.app](https://crop-yield-agentic-ai-x2cgsdmypttccctrauixsw.streamlit.app/)
 
 ---
 
