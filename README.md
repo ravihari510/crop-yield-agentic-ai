@@ -21,6 +21,10 @@ agriculture knowledge base, generates a draft answer, has that answer
 critiqued for factual grounding, and returns a final response with source
 citations.
 
+See [`docs/SAMPLE_QUERIES.md`](docs/SAMPLE_QUERIES.md) for a full list of
+example questions across all three intents, including edge cases and
+queries the system correctly declines rather than hallucinating.
+
 ## 2. Architecture
 
 ```mermaid
