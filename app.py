@@ -27,7 +27,7 @@ def knowledge_base_ready() -> bool:
 st.title("🌾 Sri Lanka Crop Yield Prediction System")
 st.caption("Powered by Agentic AI with multi-source data fusion — weather, RAG knowledge base, and LLM reasoning.")
 st.warning(
-    "⚠️ Predictions are AI-generated estimates based on available data and general "
+    "Predictions are AI-generated estimates based on available data and general "
     "agricultural knowledge. They are **not** verified official forecasts.",
     icon="⚠️",
 )
